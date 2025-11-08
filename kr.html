@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Выставка недвижимости</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+        }
+        .header {
+            background: #1e3c72;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        .section {
+            margin: 40px 0;
+        }
+        .benefits {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+        .benefit {
+            flex: 1;
+            min-width: 200px;
+            background: #f5f5f5;
+            padding: 15px;
+            border-radius: 5px;
+        }
+        .form-group {
+            margin: 15px 0;
+        }
+        input {
+            width: 100%;
+            padding: 10px;
+            margin: 5px 0;
+        }
+        button {
+            background: #ff6b35;
+            color: white;
+            border: none;
+            padding: 12px;
+            width: 100%;
+            cursor: pointer;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+        td, th {
+            border: 1px solid #ddd;
+            padding: 10px;
+        }
+        .footer {
+            background: #1e3c72;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <p>11 и 12 ноября 2022</p>
+        <h1>Московская международная выставке недвижимости</h1>
+        <p>Москва, Тишинская площадь, 1, стенд №21</p>
+        <button>Регистрация</button>
+        <p>Вход бесплатный по предварительной регистрации</p>
+    </div>
+
+    <div class="container">
+        <div class="section">
+            <h2>Добро пожаловать на самую большую выставку зарубежной недвижимости в России</h2>
+            <p>Мы проводим 37 международную выставку недвижимости, первая из которых прошла в 2003 году.</p>
+            <p>На выставке будет представлено 70 участников из более чем 20 стран мира, среди них крупнейшин застройщики недвижимости, финансово-инвестиционные компании.</p>
+            <img src="photo\woman.png">
+            <p>Спикеры мирового уровня дадут ряд лекций и поделятся своим опытом в развитии рынка недвижимости.</p>
+            <img src="photo\Group.png" width="750">
+        </div>
+
+        <div class="section">
+            <h2>ПОЛУЧИТЕ БОЛЬШЕ ОТ МЕРОПРИЯТИЯ</h2>
+            <div class="benefits">
+                <div class="benefit">
+                    <h3>Спикеры мирового уровня</h3>
+                    <p>Узнайте новые возможности и решения от ведущих экономистов и профессионалов в сфере недвижимости.</p>
+                </div>
+                <div class="benefit">
+                    <h3>Инвестиционные возможности</h3>
+                    <p>Идеальное мероприятие для инвесторов, управляющих активами и состоятельных людей, желающих открыть для себя новые возможности для инвестиций.</p>
+                </div>
+                <div class="benefit">
+                    <h3>Полезные знакомства</h3>
+                    <p>Познакомьтесь с ведущими экспертами отрасли и вместе найдите решения и возможности для решения текущих рыночных задач во всех секторах недвижимости.</p>
+                </div>
+            </div>
+        </div>
+        <div class="section">
+            <h2>Кому будет полезно</h2>
+            <table>
+                <tr>
+                    <td>Инвесторы</td>
+                    <td>Люди, которые хотят переехать</td>
+                    <td>Профессиональные риелторы</td>
+                </tr>
+            </table>
+        </div>
+
+        <div class="section">
+            <h2>О ПАРТНЕРЕ ВЫСТАВКИ</h2>
+            <h3>Key One Realty — ключевой партнер выставки</h3>
+            <p>Наша команда работает в сфере недвижимости более 15 лет и обслуживает множество разных клиентов из всех слоев общества.</p>
+            <p>Мы предоставляем полный спектр услуг, от покупки до полного удаленного управления вашим объектом, а наши индивидуальные решения дадут вам уникальный опыт, который заставит вас вернуться снова.</p>
+        </div>
+
+        <div class="section">
+            <h2>ВРЕМЯ ПРОВЕДЕНИЯ</h2>
+            <table>
+                <tr>
+                    <td>11 ноября 12:00 – 19:00</td>
+                    <td>12 ноября 11:00 – 19:00</td>
+                </tr>
+            </table>
+        </div>
+
+        <div class="section">
+            <h2>Регистрация на мероприятие</h2>
+            <p>Вход на мероприятие бесплатный по предварительной регистрации</p>
+            <form>
+            <table>
+                <tr>
+                    <td>
+                        <input type="text" placeholder="Имя" required>
+                    </td>
+                    <td>
+                        <input type="email" placeholder="Email" required>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <input type="text" placeholder="Фамилия" required>
+                    </td>
+                    <td>
+                        <input type="tel" placeholder="Телефон" required>
+                    </td>
+                </tr>
+            </table>
+            <button type="submit">ЗАРЕГИСТРИРОВАТЬСЯ</button>
+        </form>
+        </div>
+
+        <div class="section">
+            <h2>СХЕМА ПРОЕЗДА</h2>
+            <p><strong>Адрес:</strong> Москва, Тишинская площадь, 1</p>
+            <img src="photo\map.png">
+            <p><strong>Как доехать на машине:</strong></p>
+            <p>от площади Белорусского вокзала по ул. 2-я Брестская (одностороннее движение) на 2-м светофоре - поворот направо, на ул. Васильевская, которая выходит на Тишинскую площадь. ТВК "Тишинка" видно прямо по ходу движения в конце ул. Васильевской.</p>
+            <p><strong>На общественном транспорте:</strong></p>
+            <p>м. Белорусская-кольцевая, выход к Белорусскому вокзалу, остановка автобуса около аптеки (2-я Брестская д.43), далее на автобусах МП66 или М536, 2-я остановка - "Тишинская площадь".</p>
+            <p><strong>Как доехать на машине:</strong></p>
+            <p>м. Белорусская-кольцевая, выход к Белорусскому вокзалу, направление к перекрестку, далее по ул. 2-я Брестская до первого светофора, направо по ул. Большая Грузинская до первого светофора, далее налево через Тишинскую площадь.</p>
+        </div>
+    </div>
+
+    <div class="container">
+        <h2>ПОСЛЕДНИЕ ПРЕДЛОЖЕНИЯ</h2>
+        <p>Новые предложения недвижимости от Key One Realty</p>
+        <button>ПОСМОТРЕТЬ ПРЕДЛОЖЕНИЯ</button>
+    </div>
+
+    <div class="footer">
+        <img src="photo\Mask.png">
+        <p>11 и 12 Ноября 2022</p>
+        <p>Москва, Тишинская площадь, 1, стенд №21</p>
+        <p>+9714208911 info@keyonerealtygroup.com</p>
+        <p>© Copyright 2022 - Key One Realty Group</p>
+    </div>
+</body>
+</html>
